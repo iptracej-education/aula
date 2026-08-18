@@ -42,7 +42,7 @@ After context compression or process restart, the orchestrator can reconstruct w
 
 Rekodo provides a default orchestrator as a separate, replaceable user-space component. Applications may extend it or bring their own orchestrator as long as they communicate through the Rekodo Runtime protocol.
 
-The orchestrator is a programmable framework, not an LLM. It may combine ordinary program logic with commercial, open-source, or local LLMs as reasoning components.
+The orchestrator is a programmable framework, not just an LLM. It may combine ordinary program logic with commercial, open-source, or local LLMs as reasoning components.
 
 The orchestrator controls the run. It is responsible for:
 
